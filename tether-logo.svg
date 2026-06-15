@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <!-- Green background circle -->
+  <circle cx="500" cy="500" r="500" fill="#26a69a"/>
+  
+  <!-- White T logo -->
+  <g fill="white">
+    <!-- Horizontal top bar -->
+    <rect x="290" y="280" width="420" height="125"/>
+    
+    <!-- Vertical stem -->
+    <rect x="425" y="380" width="150" height="515"/>
+    
+    <!-- Oval/ellipse around the stem -->
+    <ellipse cx="500" cy="490" rx="215" ry="90" fill="none" stroke="white" stroke-width="40"/>
+  </g>
+</svg>
